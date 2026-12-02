@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Музей</title>
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f4f1ec;
+    color: #2b2b2b;
+    min-height: 100vh;
+    padding: 30px 16px 40px;
+  }
+
+  header {
+    text-align: center;
+    margin-bottom: 34px;
+  }
+
+  header h1 {
+    font-size: 3.6rem;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: #3a2e25;
+  }
+
+  header h1::after {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 3px;
+    background: #b08d57;
+    margin: 16px auto 0;
+    border-radius: 2px;
+  }
+
+  /* Всегда 3 колонки — все 6 блоков видны сразу */
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
+  .card {
+    position: relative;
+    display: block;
+    border-radius: 24px;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+    background: #ddd8d0;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-decoration: none;
+  }
+
+  .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.22);
+  }
+
+  .card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+  }
+
+  .card:hover img {
+    transform: scale(1.06);
+  }
+
+  .card__caption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 18px 20px;
+    color: #fff;
+    font-size: 1.15rem;
+    font-weight: 600;
+    background: linear-gradient(to top, rgba(0,0,0,0.75), rgba(0,0,0,0));
+  }
+
+  /* Планшет — колонки те же (3), уменьшаем только отступы и шрифт */
+  @media (max-width: 900px) {
+    body { padding: 20px 12px 30px; }
+    .gallery { gap: 14px; }
+    header h1 { font-size: 2.4rem; letter-spacing: 4px; }
+    .card { border-radius: 16px; }
+    .card__caption { font-size: 0.9rem; padding: 10px 12px; }
+  }
+
+  /* Телефон — по-прежнему 3 колонки, всё 6 блоков на экране */
+  @media (max-width: 560px) {
+    body { padding: 14px 6px 20px; }
+    .gallery { gap: 6px; }
+    header h1 { font-size: 1.4rem; letter-spacing: 2px; }
+    header h1::after { width: 50px; margin-top: 8px; }
+    header { margin-bottom: 16px; }
+    .card { border-radius: 10px; }
+    .card__caption { font-size: 0.62rem; padding: 5px 6px; }
+  }
+</style>
+</head>
+<body>
+
+  <header>
+    <h1>Музей</h1>
+  </header>
+
+  <main class="gallery">
+
+    <a class="card" href="bloki/blok1.html">
+      <img src="images/blok1.png" alt="Блок 1">
+      <span class="card__caption">Блок 1</span>
+    </a>
+
+    <a class="card" href="bloki/blok2.html">
+      <img src="images/blok1.png" alt="Блок 1">
+      <span class="card__caption">Блок 2</span>
+    </a>
+
+    <a class="card" href="bloki/blok3.html">
+      <img src="images/blok1.png" alt="Блок 1">
+      <span class="card__caption">Блок 3</span>
+    </a>
+
+    <a class="card" href="bloki/blok4.html">
+      <img src="images/blok1.png" alt="Блок 1">
+      <span class="card__caption">Блок 4</span>
+    </a>
+
+    <a class="card" href="bloki/blok5.html">
+      <img src="images/blok1.png" alt="Блок 1">
+      <span class="card__caption">Блок 5</span>
+    </a>
+
+    <a class="card" href="bloki/blok5.html">
+      <img src="images/blok1.png" alt="Блок 1">
+      <span class="card__caption">Блок 6</span>
+    </a>
+
+  </main>
+
+</body>
+</html>
