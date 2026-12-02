@@ -111,6 +111,12 @@
     .card { border-radius: 10px; }
     .card__caption { font-size: 0.62rem; padding: 5px 6px; }
   }
+  /* это добавляется в медиазапрос для телефона */
+  @media (max-width: 560px) {
+     .gallery {
+     grid-template-columns: repeat(2, 1fr);  /* ← вот тут 2×3 */
+     gap: 8px;
+  }
 </style>
 </head>
 <body>
